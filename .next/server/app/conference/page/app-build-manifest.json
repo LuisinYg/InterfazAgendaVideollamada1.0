@@ -1,0 +1,20 @@
+{
+  "pages": {
+    "/conference/page": [
+      "static/chunks/workspace_src_app_globals_4b2d92ec.css",
+      "static/chunks/node_modules_faa44340._.js",
+      "static/chunks/workspace_src_98deeaa5._.js",
+      "static/chunks/workspace_src_app_layout_tsx_c0237562._.js",
+      "static/chunks/workspace_src_2429fcb1._.js",
+      "static/chunks/node_modules_67d6cab0._.js",
+      "static/chunks/workspace_src_app_conference_page_tsx_78d3bd9c._.js",
+      "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_fd44f5a4._.js",
+      "static/chunks/node_modules_next_dist_compiled_2ce9398a._.js",
+      "static/chunks/node_modules_next_dist_client_8f19e6fb._.js",
+      "static/chunks/node_modules_next_dist_2ecbf5fa._.js",
+      "static/chunks/node_modules_@swc_helpers_cjs_00636ac3._.js",
+      "static/chunks/workspace_e69f0d32._.js",
+      "static/chunks/workspace_93808211._.js"
+    ]
+  }
+}
